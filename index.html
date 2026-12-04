@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#07130f">
 <title>低 Y 女巫小屋搜索 · WebAssembly 版</title>
-<meta name="description" content="在浏览器里使用 WebAssembly 搜索 Minecraft Java 版低 Y 坐标女巫小屋。支持 1.18 ~ 26.3、普通 / 巨型 / 单群系世界，种子不上传，完全本地计算。">
+<meta name="description" content="在浏览器里使用 WebAssembly 搜索 Minecraft Java 版低 Y 坐标女巫小屋。支持 1.18 ~ 26.4、普通 / 巨型 / 单群系世界，种子不上传，完全本地计算。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f18'/%3E%3Cpath d='M12 34 32 16l20 18' fill='none' stroke='%233ddc97' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 33v15h24V33' fill='none' stroke='%238ef0c0' stroke-width='4' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='40' r='3.5' fill='%23f6c66a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -111,7 +111,7 @@
         </a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><strong>1.18 – 26.3</strong><span data-i18n="hero.stat1">版本支持</span></div>
+        <div class="stat"><strong>1.18 – 26.4</strong><span data-i18n="hero.stat1">版本支持</span></div>
         <div class="stat"><strong>3</strong><span data-i18n="hero.stat2">世界类型</span></div>
         <div class="stat"><strong>100%</strong><span data-i18n="hero.stat3">本地计算</span></div>
       </div>
@@ -138,7 +138,7 @@
         </div>
         <div class="terminal-meta">
           <span><i class="meta-dot"></i>seed <code>-1024459017</code></span>
-          <span>26.2 ~ 26.3</span>
+          <span>26.2+</span>
         </div>
       </div>
       <div class="float-chip chip-a"><svg class="icon"><use href="#i-bolt"></use></svg><span>WASM · 本地</span></div>
@@ -225,9 +225,9 @@
                   <label class="form-label" for="sVersion"><span data-i18n="label.version">版本</span></label>
                   <div class="form-control">
                     <select id="sVersion">
-                      <option value="26.2">26.2 ~ 26.3</option>
-                      <option value="1.19">1.19.x ~ 26.1</option>
-                      <option value="1.18">1.18.x</option>
+                      <option value="26.2">26.2+</option>
+                      <option value="1.19">1.19 ~ 26.1</option>
+                      <option value="1.18">1.18</option>
                     </select>
                   </div>
                   <span class="form-aside"></span>
@@ -367,9 +367,9 @@
                   <label class="form-label" for="lVersion"><span data-i18n="label.version">版本</span></label>
                   <div class="form-control">
                     <select id="lVersion">
-                      <option value="26.2">26.2 ~ 26.3</option>
-                      <option value="1.19">1.19.x ~ 26.1</option>
-                      <option value="1.18">1.18.x</option>
+                      <option value="26.2">26.2+</option>
+                      <option value="1.19">1.19 ~ 26.1</option>
+                      <option value="1.18">1.18</option>
                     </select>
                   </div>
                   <span class="form-aside"></span>
@@ -619,7 +619,7 @@
       <article class="feature-card">
         <span class="feature-icon"><svg class="icon"><use href="#i-globe"></use></svg></span>
         <h3 data-i18n="features.f4.title">多版本 · 多世界</h3>
-        <p data-i18n="features.f4.body">支持 26.2~26.3、1.19.x~26.1、1.18.x，以及普通、巨型生物群系、单群系（沼泽）三种世界。</p>
+        <p data-i18n="features.f4.body">支持 26.2+、1.19~26.1、1.18，以及普通、巨型生物群系、单群系（沼泽）三种世界。</p>
       </article>
     </div>
   </section>
@@ -696,7 +696,7 @@
       </details>
       <details class="faq-item">
         <summary><span data-i18n="faq.q6">支持哪些版本和世界类型？</span><span class="faq-plus"></span></summary>
-        <div class="faq-body" data-i18n="faq.a6">支持 26.2~26.3（默认）、1.19.x~26.1、1.18.x；世界类型支持普通、巨型生物群系和单群系（沼泽）。版本会同时影响阶段 1 规则和群系参数表。</div>
+        <div class="faq-body" data-i18n="faq.a6">支持 26.2+（默认）、1.19~26.1、1.18；世界类型支持普通、巨型生物群系和单群系（沼泽）。版本会同时影响阶段 1 规则和群系参数表。</div>
       </details>
       <details class="faq-item">
         <summary><span data-i18n="faq.q7">可以在 macOS / Linux 上运行吗？</span><span class="faq-plus"></span></summary>

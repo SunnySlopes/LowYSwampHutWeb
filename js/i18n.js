@@ -38,7 +38,7 @@
       'features.f3.title': '精确的小屋 Y',
       'features.f3.body': 'Y 来自 footprint 全部 63 列的平均高度，并经过含水层灌满判定 —— 就是游戏里真实的建筑高度。',
       'features.f4.title': '多版本 · 多世界',
-      'features.f4.body': '支持 26.2~26.3、1.19.x~26.1、1.18.x，以及普通、巨型生物群系、单群系（沼泽）三种世界。',
+      'features.f4.body': '支持 26.2+、1.19~26.1、1.18，以及普通、巨型生物群系、单群系（沼泽）三种世界。',
 
       'app.eyebrow': '搜索控制台',
       'app.title': '开始寻找你的低 Y 女巫小屋',
@@ -147,7 +147,7 @@
       'faq.q5': '会上传我的种子或数据吗？',
       'faq.a5': '不会。页面没有后端接口，所有计算在浏览器本地完成。种子只存在于当前页面内存中，刷新或关闭页面后即消失。',
       'faq.q6': '支持哪些版本和世界类型？',
-      'faq.a6': '支持 26.2~26.3（默认）、1.19.x~26.1、1.18.x；世界类型支持普通、巨型生物群系和单群系（沼泽）。版本会同时影响阶段 1 规则和群系参数表。',
+      'faq.a6': '支持 26.2+（默认）、1.19~26.1、1.18；世界类型支持普通、巨型生物群系和单群系（沼泽）。版本会同时影响阶段 1 规则和群系参数表。',
 
       'credit.quote': '每一个种子，都有一个低 y 女巫小屋的梦想。',
       'credit.by': '—— SunnySlopes · 原作：b站 M33三角座星系 & SunnySlopes',
@@ -289,7 +289,7 @@
       'features.f3.title': 'Exact hut Y',
       'features.f3.body': 'Y is the average of all 63 footprint columns, checked against the aquifer flood test — the real in-game hut height.',
       'features.f4.title': 'Many versions',
-      'features.f4.body': '26.2~26.3, 1.19.x~26.1 and 1.18.x, with Normal, Large Biomes and Single Biome (Swamp) world presets.',
+      'features.f4.body': '26.2+, 1.19~26.1 and 1.18, with Normal, Large Biomes and Single Biome (Swamp) world presets.',
 
       'app.eyebrow': 'SEARCH CONSOLE',
       'app.title': 'Start hunting your low-Y swamp hut',
@@ -398,7 +398,7 @@
       'faq.q5': 'Do you upload my seed or data?',
       'faq.a5': 'No. There is no backend. Everything is computed locally in your browser. Seeds only live in the current page’s memory and disappear when you refresh or close the page.',
       'faq.q6': 'Which versions and world types are supported?',
-      'faq.a6': '26.2~26.3 (default), 1.19.x~26.1 and 1.18.x, with Normal, Large Biomes and Single Biome (Swamp) presets. The version affects both phase 1 rules and the biome parameter table.',
+      'faq.a6': '26.2+ (default), 1.19~26.1 and 1.18, with Normal, Large Biomes and Single Biome (Swamp) presets. The version affects both phase 1 rules and the biome parameter table.',
 
       'credit.quote': 'Every seed has a dream of a low-Y swamp hut.',
       'credit.by': '— SunnySlopes · Original by M33Galaxy & SunnySlopes',

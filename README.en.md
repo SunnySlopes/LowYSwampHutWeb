@@ -64,7 +64,7 @@ The “Mobile / Desktop” links at the bottom switch between editions.
 |---|---|
 | Single-seed search | Any 64-bit seed; the default range is the world border |
 | Seed-list search | Upload a `txt` file, one seed per line; blank lines and `#` comments are ignored; default range 256 |
-| Versions | 26.2~26.3 (default), 1.19.x~26.1, 1.18.x |
+| Versions | 26.2+ (default), 1.19~26.1, 1.18 |
 | World types | Normal, Large Biomes, Single Biome (Swamp) |
 | Height filter | Only **-40 / -50 / -54** (-40 is the loosest) |
 | Exact Y | Same 63-column footprint average plus aquifer flood test as the desktop edition |
